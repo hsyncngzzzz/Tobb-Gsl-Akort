@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">Tobb Gsl Akort</string>
+
+    <!-- Navigation -->
+    <string name="nav_tuner">Akort</string>
+    <string name="nav_drone">Diyapazon</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Instruments -->
+    <string name="inst_violin">Keman</string>
+    <string name="inst_viola">Viyola</string>
+    <string name="inst_cello">Çello</string>
+    <string name="inst_guitar">Gitar</string>
+    <string name="inst_chromatic">Kromatik</string>
+
+    <!-- Tuner status -->
+    <string name="status_listening">Dinleniyor…</string>
+    <string name="status_paused">Duraklatıldı</string>
+    <string name="status_waiting">Tel sesi bekleniyor</string>
+    <string name="status_in_tune">Tam Akort</string>
+    <string name="status_flat_minor">Hafif Pes · İnce ayar</string>
+    <string name="status_sharp_minor">Hafif Tiz · İnce ayar</string>
+    <string name="status_flat_major">Pes · Sıkın</string>
+    <string name="status_sharp_major">Tiz · Gevşetin</string>
+    <string name="status_auto">Oto</string>
+    <string name="status_locked">Kilitli</string>
+    <string name="action_pause_mic">Mikrofonu duraklat</string>
+    <string name="action_resume_mic">Mikrofonu başlat</string>
+    <string name="action_play_ref">Referans sesini çal</string>
+    <string name="label_signal_level">Sinyal</string>
+    <string name="label_confidence">Kararlılık</string>
+    <string name="label_stability_history">Frekans kararlılığı</string>
+    <string name="label_raw_source">Ham Kapsül</string>
+    <string name="label_mic_source">Mikrofon</string>
+    <string name="label_strings_hint">Otomatik veya kilitlemek için tele dokunun</string>
+    <string name="label_hz_unit">Hz</string>
+    <string name="label_cent_unit">¢</string>
+    <string name="label_strobe_hint">Mikro-strob</string>
+
+    <!-- Permission screen -->
+    <string name="perm_title">Akustik Hassasiyetle Akort</string>
+    <string name="perm_subtitle">Tobb Gsl Akort, keman ve akustik tellerin temel frekansını yakalamak için yalnızca cihaz içi mikrofon erişimi kullanır.</string>
+    <string name="perm_privacy_note">Ses kaydı yapılmaz · İnternet gerekmez · Reklamsız</string>
+    <string name="perm_grant_button">Mikrofonu Etkinleştir</string>
+    <string name="perm_settings_button">Uygulama Ayarlarını Aç</string>
+    <string name="perm_denied_hint">Mikrofon izni kapalı olduğu için canlı akort başlatılamıyor. İsterseniz Diyapazon sekmesinden referans seslerini dinleyebilirsiniz.</string>
+    <string name="cd_violin_illustration">Keman köprüsü ve akustik ses dalgaları illüstrasyonu</string>
+
+    <!-- Audio error -->
+    <string name="mic_error_title">Mikrofon açılamadı</string>
+    <string name="mic_error_desc">Başka bir uygulama mikrofonu kullanıyor olabilir. Lütfen kapatıp tekrar deneyin.</string>
+    <string name="mic_error_retry">Tekrar Dene</string>
+
+    <!-- Drone / Reference Tone -->
+    <string name="drone_title">Diyapazon &amp; Dem</string>
+    <string name="drone_subtitle">Kulaktan akort ve entonasyon çalışması için saf referans sesleri</string>
+    <string name="drone_timbre_label">Tını</string>
+    <string name="drone_timbre_sine">Saf Sinüs</string>
+    <string name="drone_timbre_bowed">Yaylı Dem</string>
+    <string name="drone_timbre_fork">Diyapazon</string>
+    <string name="drone_strings_label">Enstrüman Telleri</string>
+    <string name="drone_fifths_label">Çift Tel Beşlileri</string>
+    <string name="drone_fifths_hint">Keman beşli uyumunu dinleyerek akort edin</string>
+    <string name="drone_chromatic_label">Kromatik Nota Seçici</string>
+    <string name="drone_stop_button">Sesi Durdur</string>
+    <string name="drone_playing_status">Çalıyor</string>
+    <string name="drone_idle_status">Dinlemek için bir tele veya notaya dokunun</string>
+    <string name="drone_volume_label">Ses Düzeyi</string>
+    <string name="drone_octave_down">Oktav düşür</string>
+    <string name="drone_octave_up">Oktav yükselt</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_calibration">Kalibrasyon &amp; Akort Sistemi</string>
+    <string name="settings_a4_label">Referans La (A4)</string>
+    <string name="settings_a4_decrease">Referans frekansını azalt</string>
+    <string name="settings_a4_increase">Referans frekansını artır</string>
+    <string name="settings_preset_baroque">415</string>
+    <string name="settings_preset_432">432</string>
+    <string name="settings_preset_std">440</string>
+    <string name="settings_preset_orch">442</string>
+    <string name="settings_preset_high">444</string>
+    <string name="settings_temperament_label">Temperament (Aralık Sistemi)</string>
+    <string name="settings_temp_equal">Eşit Temperament</string>
+    <string name="settings_temp_equal_desc">Modern piyano ve genel eşlik akordu (ET)</string>
+    <string name="settings_temp_pyth">Saf Beşliler (Pisagor)</string>
+    <string name="settings_temp_pyth_desc">Keman, viyola ve çello için tam 3:2 beşli oranı</string>
+
+    <string name="settings_section_algorithm">Mikrofon &amp; Algoritma</string>
+    <string name="settings_env_label">Ortam Gürültü Filtresi</string>
+    <string name="settings_env_quiet">Sessiz Oda</string>
+    <string name="settings_env_balanced">Dengeli</string>
+    <string name="settings_env_noisy">Prova / Gürültülü</string>
+    <string name="settings_env_desc">YIN eşik değeri ve bant-geçiren filtre duyarlılığını ortama göre ayarlar.</string>
+    <string name="settings_tolerance_label">Tam Akort Toleransı</string>
+    <string name="settings_tolerance_desc">Bu cent aralığında gösterge yeşile döner.</string>
+    <string name="settings_algo_card_title">YIN + Parabolik İnterpolasyon</string>
+    <string name="settings_algo_card_desc">4096 örneklik kayan pencere, DC giderme, enstrümana özel bant-geçiren filtre, oktav hatası koruması ve uyarlanabilir medyan yumuşatma ile yaylı seslerinde ~0.2¢ çözünürlük.</string>
+
+    <string name="settings_section_display">Görünüm &amp; Tercihler</string>
+    <string name="settings_notation_label">Nota Gösterimi</string>
+    <string name="settings_notation_solfege">Solfej (Sol · Re · La · Mi)</string>
+    <string name="settings_notation_intl">Uluslararası (G · D · A · E)</string>
+    <string name="settings_notation_both">Birlikte (La / A)</string>
+    <string name="settings_theme_label">Tema</string>
+    <string name="settings_theme_dark">Yumuşak Gece</string>
+    <string name="settings_theme_light">Pastel Kağıt</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_keep_screen_on">Ekranı açık tut</string>
+    <string name="settings_keep_screen_on_desc">Akort yaparken ekran kapanmasını engeller</string>
+    <string name="settings_haptic">Tam akort titreşimi</string>
+    <string name="settings_haptic_desc">Tel tam akorda girdiğinde hafif titreşim verir</string>
+
+    <string name="settings_privacy_footer_title">Sıfır Reklam · Sıfır İzleme</string>
+    <string name="settings_privacy_footer_desc">Kişisel kullanım için tasarlandı. Tüm ses analizi telefonunuzun işlemcisinde anlık yapılır; hiçbir veri kaydedilmez veya gönderilmez.</string>
+</resources>
